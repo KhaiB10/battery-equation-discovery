@@ -1,0 +1,30 @@
+# Datasets — too large for git, see README for download instructions
+data/
+pysr_runs/
+*.mat
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary
+*.log
+*.tmp
+hall_of_fame*.csv
+
+# PySR run artifacts
+outputs/
+*.bkup

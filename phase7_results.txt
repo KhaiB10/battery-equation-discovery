@@ -1,0 +1,10 @@
+PHASE 7 — REPLICATION OF α(T) ON SANDIA DATA
+==================================================
+
+NASA-fit law (Phase 6): α = 10.63 − 2740/T  R²=0.69 (n=19)
+Sandia-fit law (Phase 7): α = -0.04 + 186/T  R²=0.008 (n=28)
+Slope ratio: -0.07
+
+R² of NASA law applied to Sandia: -1.941
+
+VERDICT: α(T) DOES NOT REPLICATE — opposite trend in Sandia

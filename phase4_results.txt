@@ -1,0 +1,14 @@
+PHASE 4 MAKE-OR-BREAK RESULTS
+================================
+
+NASA-fit:    p=2.050, c=-15.587, in-sample R²=0.383
+Sandia held-out R² (using NASA params): 0.185
+Sandia RMSE: 0.691 Ah
+Sandia mean bias: +0.690 Ah
+
+Sandia-refit: p=1.679, c=-14.985, self R²=0.329
+Param shift: p 18.1%, c 3.9%
+
+Joint fit:   p=1.785, c=-15.579, joint R²=0.435
+
+VERDICT: FORM_FAILS

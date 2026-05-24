@@ -1,0 +1,13 @@
+PHASE 5 — UNIVERSAL TRUTH HUNT
+==============================
+
+Dimensionless variables: cap_frac = cap / C_cycle1, C-rate = I / C_cycle1
+
+Linear-Arrhenius (a + b·C-rate + c/T):
+  Coefficients: a=0.848, b=0.1088, c=-26.2
+  In-NASA R²: 0.172
+  Held-out Sandia R²: -1.424
+
+PySR (NASA-trained) on Sandia: R²=-5.081
+
+VERDICT: NO UNIVERSAL LAW — chemistry-specific parameters required
